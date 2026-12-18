@@ -1,27 +1,28 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
 
-# Testing
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Distribution
-dist/
-build/
-*.egg-info/
-
-# Local data (optional - uncomment to ignore local data)
 # .sourdough-mcp/
-
+# Distribution
 # IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
+# Local data (optional - uncomment to ignore local data)
 # OS
+# Python
+# Testing
+*$py.class
+*.egg-info/
+*.py[cod]
+*.pyc
+*.swo
+*.swp
 .DS_Store
-Thumbs.db
+.coverage
+.env
+.env.*
+.idea/
+.pytest_cache/
+.venv/
+.vscode/
+Thumbs.dbnode_modules/
+__pycache__/
+build/
+dist/
+dist/*.tmp
+htmlcov/
